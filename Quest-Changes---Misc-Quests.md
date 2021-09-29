@@ -1,7 +1,3 @@
-# Imperial Factions
-
-# Dunmer Factions
-
 # Misc Quests - Towns
 ## Pelagiad
 **[Beauty and the Bandit]**  
