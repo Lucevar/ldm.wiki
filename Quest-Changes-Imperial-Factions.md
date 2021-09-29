@@ -1,5 +1,7 @@
 # Imperial Factions
 
+## Blades
+
 ## Fighters Guild
 
 ## Imperial Cult
