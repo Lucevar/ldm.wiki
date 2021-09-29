@@ -1,5 +1,7 @@
 ## LDM - Context Matters  
-### Merged into Context Matters:
+### Incompatible
+The following mods are either merged into LDM, recreated from scratch in LDM, or heavily inspired a feature in LDM. As such, they are not compatible and shouldn't be run alongside LDM - but please do consider downloading and endorsing the originals, as this mod owes a huge debt of thanks to the following mods and the authors who were generous enough to allow me to include their work.  
+
 * [**A Cure for Vampirism - Skink's Solution**](https://www.nexusmods.com/morrowind/mods/47375) by Alice  
 * [**FMI - Disease Description**](https://www.nexusmods.com/morrowind/mods/47331) by PoodleSandwich  
 * [**FMI - Misc**](https://www.nexusmods.com/morrowind/mods/47637) by PoodleSandwich 
@@ -32,6 +34,8 @@ The following mods are either merged into LDM, recreated from scratch in LDM, or
 * [**FMI - Athyn and Shardie**](https://www.nexusmods.com/morrowind/mods/47322) by PoodleSandwich  
 
 ### Partially Compatible
+The following mods are partially included in LDM, but other parts of the mod may safely be run alongside LDM. Once again, a huge thanks to the authors for allowing me to include their work.  
+
 * [**Sexual Harassment Remover**](https://www.nexusmods.com/morrowind/mods/48541) by JaceyS  
 Uses these modules:  
  3 - Telvanni Bride  
