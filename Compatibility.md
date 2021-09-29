@@ -52,7 +52,7 @@ The following mods are either merged into LDM, recreated from scratch in LDM, or
 The following mods are partially included in LDM, but other parts of the mod may safely be run alongside LDM. Once again, a huge thanks to the authors for allowing me to include their work.  
 
 * [**Sexual Harassment Remover**](https://www.nexusmods.com/morrowind/mods/48541) by JaceyS  
-Uses these modules:  
+LDM includes these modules:  
  3 - Telvanni Bride  
  5 - Crassius Curio - Hortator - Reducer  
  9 - Crassius Curio - House Hlaalu - Expander  
