@@ -1,17 +1,31 @@
 # LDM - Context Matters  
+## Requirements
+* [**Patch for Purists v4+**](https://www.nexusmods.com/morrowind/mods/45096) by Half11   
+
 ## Incompatible because already included
 The following mods are either merged into LDM, recreated from scratch in LDM, or heavily inspired a feature in LDM. As such, they are not compatible and shouldn't be run alongside LDM - but please do consider downloading and endorsing the originals, as this mod owes a huge debt of thanks to the following mods and the authors who were generous enough to allow me to include their work.  
 
 * [**A Cure for Vampirism - Skink's Solution**](https://www.nexusmods.com/morrowind/mods/47375) by Alice  
-* [**FMI - Disease Description**](https://www.nexusmods.com/morrowind/mods/47331) by PoodleSandwich  
-* [**FMI - Misc**](https://www.nexusmods.com/morrowind/mods/47637) by PoodleSandwich 
-* [**FMI - Ingredients Locations**](https://www.nexusmods.com/morrowind/mods/47324) by PoodleSandwich  
+* [**FMI - Disease Descriptions**](https://www.nexusmods.com/morrowind/mods/47331) by PoodleSandwich  
+LDM - Context Matters includes and expands on the disease descriptions where they're relevant to the vanilla game. It doesn't include any of the creature and disease distribution changes made by FMI - Disease Descriptions.  
+* [**FMI - Misc**](https://www.nexusmods.com/morrowind/mods/47637) by PoodleSandwich  
+LDM - Context matters includes and tweaks most of the dialogue changes made in FMI - Misc. It doesn't include the gravedust availability tweak, nor does it carry over the changes FMI - Misc makes to Ajira's inventory. 
+* [**FMI - Ingredient Locations**](https://www.nexusmods.com/morrowind/mods/47324) by PoodleSandwich  
+* [**LDM - Vampire Talk**](https://www.nexusmods.com/morrowind/mods/47556) by Lucevar﻿  
+* [**LDM - Abolitionists**](https://www.nexusmods.com/morrowind/mods/47499) by Lucevar﻿  ﻿
+* [**LDM - Ooh You're Naked begone﻿**](https://www.nexusmods.com/morrowind/mods/47284) by Lucevar﻿  
+* [**LDM - Caius Directions Anti-Journal﻿**](https://www.nexusmods.com/morrowind/mods/47224) by Lucevar﻿  
+* [**LDM - Ashlanders**](https://www.nexusmods.com/morrowind/mods/48702) by Lucevar﻿  
+
+## Other potential compatibility issues
+- Any mods that change the Sleeper script (except Patch for Purists) should load LATER THAN Context Matters. You'll lose the context sensitive nolore changes from Context Matters in this scenario.  
+- Any mods that change Karrod in any way (eg changing his equipment, stats, or script) should load LATER THAN Context Matters. You'll lose the nolore addition to his script, which means one or two dialogue responses may not be entirely in character.  
 
 # LDM - Choices and Consequences  
 ## Requirements and load order 
 **Requirements**:
 - Either MCP with Allow Faction Leaving patch enabled, or OpenMW 0.46+  
-- Patch for Purists v4+  
+- [**Patch for Purists v4+**](https://www.nexusmods.com/morrowind/mods/45096) by Half11    
 
 **Load Order**:
 - Patch for Purists.esm  
@@ -47,6 +61,7 @@ The following mods are either merged into LDM, recreated from scratch in LDM, or
 * [**FMI - Note from the Archcanon Fix**](https://www.nexusmods.com/morrowind/mods/45778) by PoodleSandwich  
 * [**FMI - Current Councilors**](https://www.nexusmods.com/morrowind/mods/47342) by PoodleSandwich  
 * [**FMI - Athyn and Shardie**](https://www.nexusmods.com/morrowind/mods/47322) by PoodleSandwich  
+* [**Balmora Rumor Fix**](https://www.nexusmods.com/morrowind/mods/47455) by Lucevar  
 
 ## Partially Compatible
 The following mods are partially included in LDM, but other parts of the mod may safely be run alongside LDM. Once again, a huge thanks to the authors for allowing me to include their work.  
