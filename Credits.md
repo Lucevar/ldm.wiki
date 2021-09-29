@@ -16,8 +16,9 @@ spockthewok - suggestions and bug reports
 praisejebus732 - suggestions and bug reports  
 
 ## LDM - Choices and Consequences  
-Credits for mods included, partially included, or used as inspiration:  
-=====================================================================  
+
+### Credits for mods included, partially included, or used as inspiration:  
+
 1lartur0 - [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797)  
 
 Half11 - [**Expansion Delay**](https://www.nexusmods.com/morrowind/mods/47588)  
@@ -53,10 +54,8 @@ Remiros -
 JaceyS - [**Sexual Harassment Remover**](https://www.nexusmods.com/morrowind/mods/48541)  
 * Uses these modules: Telvanni Bride, Crassius Curio - Hortator, Crassius Curio - House Hlaalu, Nels Llendo  
 
-Playtesting  
-=====================================================================  
+### Playtesting  
 Blobby/Safebox/Ay Papi/Simpy  
 
-Feedback and Ideas  
-=====================================================================  
+### Feedback and Ideas  
 Alice, 1lartur0, PoodleSandwich, RedFurryDemon, R-Zero, Melchior Dahrk, Cyprinus, Remiros, Half11, abot, RandomPal, NihilisticPoet, TriangleTooth, Blobby/Safebox/Ay Papi/Simpy  
