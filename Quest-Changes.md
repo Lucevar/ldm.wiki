@@ -18,6 +18,9 @@ Merges and extends changes from [**GAMA**](https://www.nexusmods.com/morrowind/m
 * New dialogue from some NPCs about *[Fargoth's Hiding Place]* - eg Arrille will have a disposition drop if you ask him about it before warning Fargoth about Hrisskar, or after you rob Fargoth. They're friends, after all.  
 * New dialogue for Fargoth about *[someone in particular]* depending on the status of this quest.  
 * New *[latest rumors]* line for Arrille depending on the quest status.  
+* Spoiler: Hrisskar will be sent to Hla Oad with the Coast Guard after you warn Fargoth about his plans. Unfortunately for Hrisskar, he owes some people around there some money, and since he didn't get it from Fargoth...
+* Spoiler: It's the Camonna Tong, and they ain't pleased. Adds some dialogue to CT and other locals in Hla Oad about Hrisskar - before and after you find the body. 
+* Spoiler: Hrisskar's body will appear in the swamps south of Hla Oad. Take the good news back to Fargoth and have a drink with your buddy to celebrate.    
 
 **[MV_DeadTaxMan: Death of a Taxman/Murder of Processus Vitellius]**
 * Adds new quest options:  
