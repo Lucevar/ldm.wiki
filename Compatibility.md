@@ -1,5 +1,5 @@
-## LDM - Context Matters  
-### Incompatible because included
+# LDM - Context Matters  
+## Incompatible because already included
 The following mods are either merged into LDM, recreated from scratch in LDM, or heavily inspired a feature in LDM. As such, they are not compatible and shouldn't be run alongside LDM - but please do consider downloading and endorsing the originals, as this mod owes a huge debt of thanks to the following mods and the authors who were generous enough to allow me to include their work.  
 
 * [**A Cure for Vampirism - Skink's Solution**](https://www.nexusmods.com/morrowind/mods/47375) by Alice  
@@ -7,8 +7,23 @@ The following mods are either merged into LDM, recreated from scratch in LDM, or
 * [**FMI - Misc**](https://www.nexusmods.com/morrowind/mods/47637) by PoodleSandwich 
 * [**FMI - Ingredients Locations**](https://www.nexusmods.com/morrowind/mods/47324) by PoodleSandwich  
 
-## LDM - Choices and Consequences  
-### Incompatible because included
+# LDM - Choices and Consequences  
+## Requirements and load order 
+**Requirements**:
+- Either MCP with Allow Faction Leaving patch enabled, or OpenMW 0.46+  
+- Patch for Purists v4+  
+
+**Load Order**:
+- Patch for Purists.esm  
+- Patch for Purists esps  
+- Django's Dialogue.esp  
+- Improved Inns Expanded.esp  
+- LDM - Context Matters.esp  
+- LDM - Choices & Consequences.esp  
+- Hlaalu Rank Adjust, Roleplay Options for GHH, etc.  
+- Quest mods in general, especially faction expansion mods. If there's a conflict, you'll generally want them to overwrite C&C because they might have follow-on content.  
+
+## Incompatible because already included
 The following mods are either merged into LDM, recreated from scratch in LDM, or heavily inspired a feature in LDM. As such, they are not compatible and shouldn't be run alongside LDM - but please do consider downloading and endorsing the originals, as this mod owes a huge debt of thanks to the following mods and the authors who were generous enough to allow me to include their work.  
 
 * [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797) by 1lartur0  
@@ -33,7 +48,7 @@ The following mods are either merged into LDM, recreated from scratch in LDM, or
 * [**FMI - Current Councilors**](https://www.nexusmods.com/morrowind/mods/47342) by PoodleSandwich  
 * [**FMI - Athyn and Shardie**](https://www.nexusmods.com/morrowind/mods/47322) by PoodleSandwich  
 
-### Partially Compatible
+## Partially Compatible
 The following mods are partially included in LDM, but other parts of the mod may safely be run alongside LDM. Once again, a huge thanks to the authors for allowing me to include their work.  
 
 * [**Sexual Harassment Remover**](https://www.nexusmods.com/morrowind/mods/48541) by JaceyS  
