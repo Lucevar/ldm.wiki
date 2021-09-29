@@ -58,3 +58,30 @@ Karrod will give a generic, dismissive answer if asked about the Royal Guards an
 &nbsp;&nbsp;&nbsp;&nbsp; Adds a unique line for Karrod, filtered for Journal TR_Champion >= 80  
 &nbsp;&nbsp;&nbsp;&nbsp; "The Lady Barenziah is my liege's mother. She was Queen in Wayrest when I first entered King Helseth's service."  
 </details>
+
+## LDM - Choices and Consequences  
+<details>
+  <summary>LDM - Choices and Consequences v0.47 ALPHA</summary>
+  
+  ## LDM - Choices and Consequences v0.47 ALPHA
+
+### Bug Fixes
+* [Imperial Legion]: Fixed dialogue ordering issue in topic "Lugrub gro-Ogdum" that prevents the player from receiving their reward.
+* [MV_DeadTaxman: Death of a Taxman]: Fixed bug where a guard would appear to help you kill Foryn Gilnith, even if you didn't confide your suspicions with Socucius before confronting Foryn. Now you should be able to rob Foryn in peace once you kill him.
+
+### Seyda Neen  
+- NS_LookOut: Fargoth's Hiding Place]wuqst option: tell Fargoth that Hrisskar is hiring people to find his hiding spot. Learn the truth behind the rumors of Hrisskar's financial troubles.  
+- Some new dialogue lines for Seyda Neen NPCs about [Fargoth's Hiding Place]
+###  
+- Some new dialogue lines for Seyda Neen NPCs about [Fargoth's Hiding Place] and [murder of Processus Vitellius]
+
+</details>
+
+## LDM - Optional Worldspace Edits
+=============== Optional Worldspace Edit: Nine-Holes at Arrille's ===============
+Requirements:
+OAAB_Data
+Tamriel_Data 
+
+-- Added nine-holes board and various other gambling paraphernalia to Arrille's
+-- A little bit of additional misc OAAB/TD clutter
