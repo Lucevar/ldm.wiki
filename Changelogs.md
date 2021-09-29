@@ -66,22 +66,32 @@ Karrod will give a generic, dismissive answer if asked about the Royal Guards an
   ## LDM - Choices and Consequences v0.47 ALPHA
 
 ### Bug Fixes
-* [Imperial Legion]: Fixed dialogue ordering issue in topic "Lugrub gro-Ogdum" that prevents the player from receiving their reward.
-* [MV_DeadTaxman: Death of a Taxman]: Fixed bug where a guard would appear to help you kill Foryn Gilnith, even if you didn't confide your suspicions with Socucius before confronting Foryn. Now you should be able to rob Foryn in peace once you kill him.
+* **[Imperial Legion]**: Fixed dialogue ordering issue in topic "Lugrub gro-Ogdum" that prevents the player from receiving their reward.
+* **[MV_DeadTaxman: Death of a Taxman]**: Fixed bug where a guard would appear to help you kill Foryn Gilnith, even if you didn't confide your suspicions with Socucius before confronting Foryn. Now you should be able to rob Foryn in peace once you kill him.
 
 ### Seyda Neen  
-- NS_LookOut: Fargoth's Hiding Place]wuqst option: tell Fargoth that Hrisskar is hiring people to find his hiding spot. Learn the truth behind the rumors of Hrisskar's financial troubles.  
-- Some new dialogue lines for Seyda Neen NPCs about [Fargoth's Hiding Place]
-###  
-- Some new dialogue lines for Seyda Neen NPCs about [Fargoth's Hiding Place] and [murder of Processus Vitellius]
+* **[MS_LookOut: Fargoth's Hiding Place]**  
+&nbsp;&nbsp;&nbsp;&nbsp; - Added new quest option: tell Fargoth that Hrisskar is hiring people to find his hiding spot. Events will unfold a bit differently after that - learn the truth behind the rumors of Hrisskar's financial troubles.  
+&nbsp;&nbsp;&nbsp;&nbsp; - Added relevant journal entries + scripts  
+&nbsp;&nbsp;&nbsp;&nbsp; - Some new dialogue lines for Seyda Neen NPCs about [Fargoth's Hiding Place], [someone in particular], and [latest rumors]  
+&nbsp;&nbsp;&nbsp;&nbsp; - Added dialogue to NPCs in Hla Oad about [Hrisskar Flat-Foot] if you take the new quest option.  
+* **[MV_DeadTaxMan: Death of a Taxman]**  
+&nbsp;&nbsp;&nbsp;&nbsp; - Some new dialogue lines for Seyda Neen NPCs (Fargoth, Census and Excise officials) about [murder of Processus Vitellius]
 
 </details>
 
-## LDM - Optional Worldspace Edits
-=============== Optional Worldspace Edit: Nine-Holes at Arrille's ===============
-Requirements:
-OAAB_Data
-Tamriel_Data 
 
--- Added nine-holes board and various other gambling paraphernalia to Arrille's
--- A little bit of additional misc OAAB/TD clutter
+## LDM - Optional Worldspace Edits
+<details>
+  <summary>LDM - Optional Worldspace Edits - Nine-Holes at Arrille's v1.0</summary>
+  
+  ## LDM - Optional Worldspace Edits - Nine-Holes at Arrille's v1.0
+
+**Requirements**:  
+* [**OAAB_Data**](https://www.nexusmods.com/morrowind/mods/49042) by OAAB Team  
+* [**Tamriel_Data**](https://www.nexusmods.com/morrowind/mods/44537) by Tamriel Rebuilt and Project Tamriel   
+
+Dialogue in Seyda Neen talks about how the guards are a pack of lazy fetchers who would rather play Nine-holes at Arrille's than do their jobs. But there's no sign of gambling at Arrille's in vanilla. This tiny interior overhaul fixes that by adding a Nine-holes board and various other gambling clutter, as well as a small amount of other misc clutter.  
+* Changes cell: Seyda Neen, Arrille's Tradehouse  
+* Added nine-holes board and various other gambling paraphernalia to Arrille's  
+* A little bit of additional misc OAAB/TD clutter  
