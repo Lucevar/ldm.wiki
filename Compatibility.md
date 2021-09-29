@@ -1,5 +1,5 @@
 ## LDM - Context Matters  
-### Incompatible
+### Incompatible because included
 The following mods are either merged into LDM, recreated from scratch in LDM, or heavily inspired a feature in LDM. As such, they are not compatible and shouldn't be run alongside LDM - but please do consider downloading and endorsing the originals, as this mod owes a huge debt of thanks to the following mods and the authors who were generous enough to allow me to include their work.  
 
 * [**A Cure for Vampirism - Skink's Solution**](https://www.nexusmods.com/morrowind/mods/47375) by Alice  
@@ -8,7 +8,7 @@ The following mods are either merged into LDM, recreated from scratch in LDM, or
 * [**FMI - Ingredients Locations**](https://www.nexusmods.com/morrowind/mods/47324) by PoodleSandwich  
 
 ## LDM - Choices and Consequences  
-### Incompatible
+### Incompatible because included
 The following mods are either merged into LDM, recreated from scratch in LDM, or heavily inspired a feature in LDM. As such, they are not compatible and shouldn't be run alongside LDM - but please do consider downloading and endorsing the originals, as this mod owes a huge debt of thanks to the following mods and the authors who were generous enough to allow me to include their work.  
 
 * [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797) by 1lartur0  
