@@ -104,12 +104,14 @@
 [**The Man Who Spoke To Slaughterfish**]  
 **Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797)  
 * Din is disabled if you decline to help
-* He will be relocated to Madach Tradehouse if your character heals him
+* He will be relocated to Fort Darius if your character heals him (changed from Madach Tradehouse in original GAMA, for compatibility with HOTV/BCOM)
 * He will stay at Gnisis Temple if taken to be healed.
+* Added a new quest option: you can now heal him with a Potion of Cure Common Disease.
 
 [**The Paralyzed Barbarian**]  
 **Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797). Change is now compatible with [**Tomb of the Snow Prince**](https://www.nexusmods.com/morrowind/mods/46810).    
 * Hisin Deep-Raed goes on holiday to Solstheim after his ordeal. In LDM, he will go to Thirsk instead of outside in the wilderness, for compatibility with TOTSP.     
+* Hisin will now get some armor on the way to his new home.  
 
 [**The Shirt of His Back**]  
 **Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797) and [**Oath To Saint Roris Instead**](https://www.nexusmods.com/morrowind/mods/47339)/[**Alice's Megamod Merge**](https://www.nexusmods.com/morrowind/mods/47466)      
