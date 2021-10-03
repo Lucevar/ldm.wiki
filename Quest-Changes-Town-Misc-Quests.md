@@ -69,6 +69,7 @@ Compatibility: Merges and extends changes from [**GAMA**](https://www.nexusmods.
 * New *[latest rumors]* line for Arrille depending on the quest status.  
 * Spoiler: Hrisskar will be sent to Hla Oad with the Coast Guard after you warn Fargoth about his plans. Unfortunately for Hrisskar, he owes some people around there some money, and since he didn't get it from Fargoth...
 * Spoiler: It's the Camonna Tong, and they ain't pleased. Adds some dialogue to CT and other locals in Hla Oad about Hrisskar - before and after you find the body. 
+* Now includes Khajiit-specific dialogue.  
 * Spoiler: Hrisskar's body will appear in the swamps south of Hla Oad. Take the good news back to Fargoth and have a drink with your buddy to celebrate.    
 
 **[MV_DeadTaxMan: Death of a Taxman/Murder of Processus Vitellius]**
