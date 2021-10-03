@@ -23,6 +23,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;  Falura Llervu, the slave in Tel Aruhn [vanilla]  
 &nbsp;&nbsp;&nbsp;&nbsp;  Yourself, if you are a high ranking member of House Telvanni.  
 
+[ **Note from the Archcanon** ]
+* The note has been edited to be gender-neutral and therefore appropriate for any PC, vs the vanilla letter that used he/him pronouns even for female PCs.  
+
 ## Misc Sixth House Quests
 [ **Ald-ruhn: Strange Man At Gindrala Hleran's House** ]  
 **Compatibility**: Integrates changes from [**Strange Man At Gindrala Hleran's House Overhaul**](https://www.nexusmods.com/morrowind/mods/47427)/[**Alice's Mega Merge**](https://www.nexusmods.com/morrowind/mods/47466)
