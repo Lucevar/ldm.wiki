@@ -57,6 +57,12 @@ Makes Darius a little bit saner. Darius now gives the Cure Kwama Queen quest fir
 * After speaking to Mansilamat's ghost, either before or after retrieving Lugrub's axe, but BEFORE bringing Darius the axe as proof, you can speak to Lugrub and arrange a proper coverup of the murder. Lugrub will give you some flin as thanks. You'll have to steal the land deed to finish the quest in this scenario.
 * Adds an option to accuse Lugrub of the murder before turning in the proof instead of conspiring with him to cover it up as per the previous option (in vanilla, if you talk to him while carrying the axe he just attacks you)
 * Adds an option to accuse Lugrub of the murder after turning in the proof, tell him he's been declared an outlaw, and that you will deliver justice.
+* Added a getDetected check to lugrubScript. He'll no longer force greet you if he can't see you.
+* Added options to leave peacefully (if you're not carrying the axe) or attempt to run past him without fighting so you can report to Darius (if you are)
+* Darius will no longer mention Lugrub having died honorably in the service of the Empire if its known that Mansilamat was murdered.
+* If you kill Lugrub without telling Darius about the murder first, and then turn up without proper evidence, he'll have you arrested for murder. If you're in the legion, you'll be expelled.
+* If you bring evidence to him after being arrested he'll have your name cleared, tho.
+* Widow Vabdas will acknowledge if you got yourself arrested in the course of helping her.
 * Darius will mention the donation fund that's being set up when you turn the quest in  
 * Changed reward: Darius now asks what your preferred weapon is and offers a choice between an Imperial Broadsword, an Imperial Spear, or an Imperial Mace as your reward for this quest. Darius mentions that maces are favoured by many knights.
 &nbsp;&nbsp;&nbsp;&nbsp;  Added Remiros' Imperial spear. 
