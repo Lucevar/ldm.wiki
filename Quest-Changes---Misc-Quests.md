@@ -1,7 +1,20 @@
 # Misc Quests - Towns
+## Balmora
+**[Town_Balmora]**  
+**Compatibility**: Contains changes from [Balmora Rumor Fix](https://www.nexusmods.com/morrowind/mods/47455) by Lucevar.  
+* You will no longer be told that Larrius Varro is looking for you until you're at least level 6. How would he know that you're good at solving problems like this when you've just stepped off the boat?  
+* You can now turn Larrius Varro down by saying you don't want to get involved in this. If you change your mind, you can still complete the quest by killing the bad people as usual.  
+* Larrius's "little present" dialogue will now change depending on whether you're a member of the Blades or not. If you haven't joined the Blades, he won't mention that it's from the Emperor. Should make this quest a little more RP-friendly for people using alternative start mods.  
+* Also makes the Larrius Varro rumors slightly less annoying:  
+&nbsp;&nbsp;&nbsp;&nbsp;  Town_Balmora 1: Checked finished so that it doesn't open the quest in the quest list when you get this rumor.  
+&nbsp;&nbsp;&nbsp;&nbsp;  Town_Balmora 5: Checked finished so that it doesn't open the quest in the quest list when you get this rumor.  
+&nbsp;&nbsp;&nbsp;&nbsp;  Town_Balmora 10: Checked restart so that it opens the quest if you got one of the other rumors before getting this entry.  
+&nbsp;&nbsp;&nbsp;&nbsp;  Town_Balmora 15: Checked restart so that it opens the quest if you got one of the other rumors before getting this entry.  
+You can still do the quest, marking it as "Finished" only makes it so that it doesn't clutter your quest list.
+
 ## Pelagiad
 **[Beauty and the Bandit]**  
-Merges and extends changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797).  
+Compatibility: Merges and extends changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797).  
 * Adds new dialogue option: you can now try to talk Maurrie out of it by telling her its a terrible idea. She'll refuse to see sense, but you can try. Provides a RP option for a "tactful, responsible adult" response, rather than "for the sake of love!" or "you're a blithering moron, I'm not helping".
 * Maurrie and Nelos's story will continue: they'll be relocated after you deliver the note. Keep an eye out for them on your travels, and find out what happens to them - your reaction to the story will determine the final outcome.  
 * Spoiler: Maurrie will reappear in Sadrith Mora at Dirty Muriel's. Nelos will reappear in jail in Ebonheart.  
@@ -22,8 +35,12 @@ Merges and extends changes from [**GAMA**](https://www.nexusmods.com/morrowind/m
 * Adds new quest options:  
 &nbsp;&nbsp;&nbsp;&nbsp; - It's now possible to start the quest by asking Thavere Vedrano about "someone in particular".  
 &nbsp;&nbsp;&nbsp;&nbsp; - After speaking to Thavere Vedrano, you can now take your suspicions to Socucius Ergalla and get his permission to dispense justice. He'll assign a guard to listen outside the door when you confront Foryn Gilnith and help you execute him if you get a confession. This makes it possible for pacifist characters to complete the quest without killing.  
+* Slight tweaks to Thavere Vedrano's dialogue.  
 * New dialogue entries for *[murder of Processus Vitellius]*, for eg. Fargoth and people in the Census and Excise Offices.  
 * Permacorpse disposal: Socucius Ergalla will now arrange for Processus Vitellius's burial when you tell him about the murder.  
 * Some tweaks to vanilla dialogue.  
 
-# Misc Quests - Wilderness
+## Vivec
+[**The Bad Actor**]  
+**Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797)  
+* Marcel Maurard will relocate to be closer to his new patron after the quest. 
