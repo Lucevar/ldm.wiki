@@ -10,6 +10,21 @@
 * Fixed dialogue filtering, so that NPC's that aren't supposed to have no dialogue topics at all (NoLore), won't have topics in their dialogue box.
 * Now you'll actually have a chance to see the Dunmer rumour ("I've been told ...is beyond me.") regarding Solstheim on Vvardenfell. Previously it was highly unlikely to come across this rumour.
 
+[ **Raven Rock: Setting Up Shop** ]
+You now have the option to build both the smithy and the trader's outpost at Raven Rock. You'll have to pay the cost from your own pocket, though, and the building will take a bit longer.
+
+Scripts edited:  
+* ColonyBaro
+* ColonyDock
+* ColonyServSmith
+* ColonyServSmithConst
+* ColonyServSmithDisable
+* ColonyServTimer
+* ColonyServTrader
+* ColonyServTraderConst
+* ColonyServTraderDisable
+* luce_ldm_ColonyBothServTimer
+
 [**The Patchwork Airship**]  
 **Compatibility**: Includes and expands on changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797) and [**Expansion Delay**](https://www.nexusmods.com/morrowind/mods/47588)  
 * Louis Beauchamp will now only appear in Ald-ruhn once you've visited Solstheim and received the final journal entry for An Island To The North (BM_rumors 100). 
