@@ -1,5 +1,5 @@
 # Bloodmoon
-[**Bloodmoon: An Island to the North**]
+[**Bloodmoon: An Island to the North**]  
 **Compatibility**: Includes and expands on changes from [**Expansion Delay**](https://www.nexusmods.com/morrowind/mods/47588).  
 * Mostly keeps Half11's implementation, except that rumours will stop when you get the final entry in the BM_Rumors journal ("I have arrived on the island of Solstheim...") instead of requiring you to start Falx Carius's first quest (BM_Morale 10).
 * Rumors about Solstheim will start at level 6.  
@@ -16,7 +16,7 @@
 * Once his quest has been started (regardless of whether you accept or refuse) he will move inside, into the Mages Guild, instead of standing around in an ashstorm forever.
 
 # Tribunal
-[Tribunal: Dark Brotherhood Attacks]
+[Tribunal: Dark Brotherhood Attacks]  
 **Compatibility**: Includes and expands on changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797) and [**Expansion Delay**](https://www.nexusmods.com/morrowind/mods/47588) and [**Quarantined Vvardenfell**](https://www.nexusmods.com/morrowind/mods/47335)    
 * Dark Brotherhood attacks are now triggered by the PC being named Hlaalu Hortator (Journal B6_HlaaluHort >= 50). Explanation: Helseth may or may not care about what a bunch of ragged Ashlanders think about an old prophecy but he DEFINITELY cares about you attempting to become war leader of his House. Being named Hortator makes you a viable political threat to him.  
 * When assassins attack, the message will now read "Something wakes you up." instead of "You are awakened by a loud noise.", because assassins are meant to be stealthy.
