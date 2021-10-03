@@ -42,7 +42,7 @@
 ### Darius Quests
 Makes Darius a little bit saner. Darius now gives the Cure Kwama Queen quest first, followed by the land deed quest. Who cares about potential new docks if the town's main industry is shut down by blight? And who gives a potentially delicate negotiation task to someone who is not just a newbie, but literally COMPLETELY UNTRIED? You've never so much as killed a scrib on behalf of the Legion but he trusts you with this? Nah.
 
-[ **Cure Kwama Queen** ]
+[ **Cure Kwama Queen** ]  
 **Compatibility**: Contains changes from [**FMI - Legion Dialogue**](https://www.nexusmods.com/morrowind/mods/47318)  
 
 * Is now the first quest you'll receive from Darius.  
@@ -55,7 +55,7 @@ Makes Darius a little bit saner. Darius now gives the Cure Kwama Queen quest fir
 * Hetman Abelmawia will give you one, and only one, scroll of blight curing if you're on the quest. He says he'll bill the Legion for it.
 * [Eggmine] topic: Keeps FMI's new lines where the legion acknowledges that they're the ones closing the mine. Doesn't change Vatollia Apo's filtering, as PfP 4.0+ now handles this.
 
-[ **Land Deed** ]
+[ **Land Deed** ]  
 * Is now the second legion quest you'll receive instead of the first.
 * Allow non-Legion characters to investigate the murder, beginning by speaking either to Widow Vabdas or by finding Mansilamat's ghost.  
 * Widow Vabdas will no longer recommend joining the legion; fixed a filter.  
@@ -70,7 +70,7 @@ Makes Darius a little bit saner. Darius now gives the Cure Kwama Queen quest fir
 * If you bring evidence to him after being arrested he'll have your name cleared, tho.
 * Widow Vabdas will acknowledge if you got yourself arrested in the course of helping her.
 * Darius will mention the donation fund that's being set up when you turn the quest in  
-* Changed reward: Darius now asks what your preferred weapon is and offers a choice between an Imperial Broadsword, an Imperial Spear, or an Imperial Mace as your reward for this quest. Darius mentions that maces are favoured by many knights.
+* Changed reward: Darius now asks what your preferred weapon is and offers a choice between an Imperial Broadsword, an Imperial Spear, or an Imperial Mace as your reward for this quest. Darius mentions that maces are favoured by many knights.  
 &nbsp;&nbsp;&nbsp;&nbsp;  Added Remiros' Imperial spear. 
 &nbsp;&nbsp;&nbsp;&nbsp;  Added Remiros' Imperial mace. 
 
