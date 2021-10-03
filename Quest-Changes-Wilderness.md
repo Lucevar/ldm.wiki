@@ -50,6 +50,7 @@
 [ **Fjol The Outlaw** ]  
 **Compatibility**: Includes [**Pacifist Options - When It Makes Sense**](https://www.nexusmods.com/morrowind/mods/47961)  
 * New quest completion option: If you encounter Fjol and give him the money he demands instead of fighting him, you can report his location to Larrius Varro and have the guards arrest him. He'll appear in prison in Fort Moonmoth later. You'll get a lesser reward for taking this path.
+* Added a force greeting to Fjol. It doesn't make sense for him to let you casually walk past him.
 
 ## Grazelands  
 [**Girith's Stolen Hides**]  
