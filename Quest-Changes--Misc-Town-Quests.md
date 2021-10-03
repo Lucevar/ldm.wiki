@@ -6,6 +6,7 @@
 * You can now turn Larrius Varro down by saying you don't want to get involved in this. If you change your mind, you can still complete the quest by killing the bad people as usual.  
 * Larrius's "little present" dialogue will now change depending on whether you're a member of the Blades or not. If you haven't joined the Blades, he won't mention that it's from the Emperor. Should make this quest a little more RP-friendly for people using alternative start mods.  
 * If the player carries out a bloodbath for Larrius Varro, the two patrons on the roof of the Council Club will relocate to the Eight Plates (move script luce_ldm_bloodbathAftermath) triggered by Larrius Varro dialogue in "work" topic. 
+* added getDeadCount checks for the two thugs and Hul in bloodbathAftermath script so they don't get moved/changed if they're dead.
 * Added unique greetings for the two patrons before/after the move to the Eight Plates.
 * Added new reactions to the massacre:  
 &nbsp;&nbsp;&nbsp;&nbsp;  Any Camonna Tong left in Balmora will comment that it's an outrage.  
