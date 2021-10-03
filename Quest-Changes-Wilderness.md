@@ -10,6 +10,11 @@
 * If both survive, Rollie and Teris Raledran will relocate to Balmora upon completion of the quest.
 * You will also have to escort Teris into Agrippina Herennia's shop for the quest to complete (opposed to outside the shop as in vanilla MW).
 
+[**The Angry Trader**]  
+**Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797)  
+* Tinos Drothan will relocate to The Flowers of Gold upon completion of the quest
+* Otherwise he will be disabled if you refuse the quest.
+
 [**The Scholars and the Mating Kagouti**]  
 **Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797)  
 * Edras Onil and Thoronor will relocate to Desele's House of Earthly Delights (much to Edras' chagrin) upon completion of the quest. 
@@ -20,6 +25,10 @@
 **Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797)  
 * Nevrasa Dralor will relocate to Suran Temple upon completion of the quest.
 
+[**Tul's Escape**]  
+**Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797)  
+* Tul is relocated to the guardhouse on Dren Plantation if Sterdecan is already dead or killed during the quest.
+
 ## Ashlands
 [**Divided by Nix-Hounds**]  
 **Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797)  
@@ -29,9 +38,28 @@
 * [Greeting 1] Edited Drerel's greeting when Falanu is dead slightly: it is now less abrupt
 * [Greeting 1] Added greetings to Falanu and Drerel once they move to the Ald Skar Inn that acknowledge that you helped them. Different lines for disposition over/under 30.  
 
+[**Lead The Pilgrim to Koal Cave**]  
+**Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797)  
+* Fonus Rathryon will relocate to Gnisis Temple upon completion of the quest.  
+
 [**Viatrix, the Annoying Pilgrim**]  
 **Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797)  
 * Viatrix Petilia will relocate to the Tower of Dusk upon completion of the quest.  
+
+## Grazelands  
+[**Girith's Stolen Hides**]  
+**Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797). Possible incompatibility with [OAAB Grazelands](https://www.nexusmods.com/morrowind/mods/49075) - make sure OAAB Grazelands loads later.    
+* As Athanden Girith knows Almsivi Intervention, he will relocate to the temple in Ald'ruhn if you decline the quest or upon completing the quest.
+
+[**Widowmaker**]  
+**Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797)  
+* After you leave the area, Botrir will go to look for the witch if you decline the quest... and it could very well end badly for him.  
+
+## Molag Amur 
+[**Marsus Tullius' Missing Hides**]  
+**Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797)  
+* Marsus Tullius will join his father, Stentus Tullius, in Tel Aruhn upon completion of the quest
+* Marsus will be disabled and Stentus will remain in Tel Aruhn if you decline the quest.
 
 ## West Gash
 [**Aeta Wave-Breaker's Jewels**]  
