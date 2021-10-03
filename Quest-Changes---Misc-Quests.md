@@ -1,7 +1,7 @@
 # Misc Quests - Towns
 ## Balmora
 **[Town_Balmora]**  
-**Compatibility**: Contains changes from [Balmora Rumor Fix](https://www.nexusmods.com/morrowind/mods/47455) by Lucevar.  
+**Compatibility**: Contains changes from [**Balmora Rumor Fix**](https://www.nexusmods.com/morrowind/mods/47455) and [**FMI - HulStop**](https://www.nexusmods.com/morrowind/mods/47121).  
 * You will no longer be told that Larrius Varro is looking for you until you have a reputation score of at least 6. How would he know that you're good at solving problems like this when you've just stepped off the boat?  
 * You can now turn Larrius Varro down by saying you don't want to get involved in this. If you change your mind, you can still complete the quest by killing the bad people as usual.  
 * Larrius's "little present" dialogue will now change depending on whether you're a member of the Blades or not. If you haven't joined the Blades, he won't mention that it's from the Emperor. Should make this quest a little more RP-friendly for people using alternative start mods.  
