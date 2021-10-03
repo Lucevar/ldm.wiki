@@ -43,7 +43,17 @@ Changes Athyn Sarethi and Shardie's appearances to better reflect their ages in 
 * Athyn's head model changed from b_n_dark_elf_m_head_05 to b_n_dark_elf_m_head_09
 * Shardie's head model changed from b_n_redguard_f_head_01 to b_n_redguard_f_head_05
 
+**Compatibility**: Includes changes from [**Redoran Freeloaders**](https://www.nexusmods.com/morrowind/mods/47321)  
+* Redoran in good standing (ie not expelled) sleep for free at the Flowers of Gold, per vanilla dialogue.
+
 ### Redoran Quests
+[ **Duel of Honor** ]  
+**Compatibility**: includes and expands on [**Duel of Honor - Improve the Chances**](https://www.nexusmods.com/morrowind/mods/47393)  
+
+* You can now improve Rothis Nethan's chances of winning the Duel of Honor by providing him with a good weapon  
+* You'll also receive word about a necromancer who should be killed at the same time.  
+* Changes in LDM: adds the option to give him quality or exclusive potions instead of standard ones, to further improve his chances.  
+
 [**Guard Sarethi Manor**]  
 * The Morag Tong and Redoran guard corpses will be cleared away on cell change after the attempted assassination. Rotting corpses aren't great decor.
 * Disables triggered by turning the quest in to Neminda.
@@ -64,6 +74,30 @@ NPCs who will be disabled:
 * Delyna Mandas will relocate to the outpost in Ald Velothi after being rescued.
 
 ## House Telvanni
+[ **Mages Guild Monopoly** ]  
+**Compatibility**: Includes and significantly expands [**Libertarian Magical Services**](https://www.nexusmods.com/morrowind/mods/46301)  
+
+* 8 new NPCs who will appear after the House Telvanni quest Mages Guild Monopoly is completed successfully (HT_Monopoly 100). 6 are Telvanni, two are independent.
+* With a lack of regulation comes, well, a lack of regulation. Not all the new NPCs are as good as their word.
+
+New NPCS:
+* Areach - Enchanter service - Gnisis, Madach Tradehouse
+* S'Ashi - thief - Khuul, Thongar's Tradehouse
+* Edrose Savos - Healer Service - Maar Gan
+* Falare Dalaril - Alchemist service - Ald Velothi
+* Ilverel Llondas - sorceror service - Ald-ruhn, Ald Skar Inn
+* Sevareni Llondas - nightblade service - Ald-ruhn, Ald Skar Inn
+* Therele Llalvi - mage service - Molag Mar
+* Urves Sedrith - battlemage service - Maar Gan, Andus Tradehouse 
+
+Changes in LDM:  
+* NPC names tweaked slightly to sound more Dunmeri.
+* The new NPCs will comment on the Mages Guild monopoly and what brings them to their new residence.
+* Some vanilla NPCs will comment on the Mages Guild monopoly and give their thoughts on the repeal.
+* More generic commentary on the repeal and what NPCs think of it - faction, class, location based.
+* Option to refuse Ranis's "unsanctioned training" quest if the monopoly has been repealed. You can now tell her she doesn't have the authority to do that.
+* Only-He-Stands-There will refuse to stop offering training if the monopoly has been repealed (with the very reasonable argument that YOU helped pass that law). If you still want to complete Ranis's quest you'll have to kill him. Ranis will be baffled but say there may be hope for you yet.
+* If the player previously persuaded Only-He-Stands-There to stop offering training for Ranis, he'll start offering training again after the monopoly is repealed. But not to the player, 'cuz you were a dick. ie his service refusal will change.
 
 ## Morag Tong
 
