@@ -72,11 +72,16 @@
 * Malexa is sacrificed and Sason will be disabled if you decline to help Malexa escape.
 
 [**Pemenie and the Boots of Blinding Speed**]  
-**Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797)  
+**Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797) and Remiros's unreleased Quest Choices mod.  
 * Pemenie will relocate to Zainsipilu upon completion of the quest or if you decline to help her. 
 * You will also be able to collect a bounty on her from guards (sans the Telvanni. Why should they care, eh?) once the topics "bounty" and "Pemenie the trader" become available, and after she's dead.
-* Adds dialogue in Caldera to point you to the quest  
-* Adds several new options for completing the quest
+* Adds dialogue in Caldera and Gnaar Mok to point you to the quest/prompt you to hand in the bounty if you kill her. Changes depending on quest state.  
+* Adds unique dialogue to Verick Gemain about Pemenie  
+* Adds several new options for completing the quest:  
+&nbsp;&nbsp;&nbsp;&nbsp;  "Not yet, but maybe later" - fob her off temporarily but leave the quest available.  
+&nbsp;&nbsp;&nbsp;&nbsp;  Buy the boots of blinding speed for 1000 gold, without escorting Pemenie.  
+&nbsp;&nbsp;&nbsp;&nbsp;  If you've heard about her bounty (GAMA_PricePemenie 5) from talking to NPCs in Caldera, you can attempt to threaten her into giving you the boots. Requires Speechcraft > 40 to succeed.
+* New greetings added that depend on quest state  
 
 [**The Weapon Delivery**]  
 **Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797) and [**Oath To Saint Roris Instead**](https://www.nexusmods.com/morrowind/mods/47339)/[**Alice's Megamod Merge**](https://www.nexusmods.com/morrowind/mods/47466)    
