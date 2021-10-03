@@ -18,3 +18,6 @@
 ## Morag Tong
 
 ## Tribunal Temple
+[ **Temple: Cleaver of St Felms** ]
+* Fixes a typo in Uvoo Llaren's line "I am disappointed by ..."
+* Changes Mendel Eves from a Nord to a Dunmer (as his name is clearly Dunmer and there is no mention of him being a Nord in the dialogue). I think it would be noteworthy if he WERE a Nord Buoyant Armiger!
