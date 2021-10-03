@@ -12,7 +12,7 @@
 * Except for the entry in Gnaar Mok when you've killed him. In that case, npcs now lose disposition.
 * Kaye also loses disposition if you killed Caryarel and bring him up again.
 
-[ **Ice Blade of the Monarch** ]
+[ **Ice Blade of the Monarch** ]   
 **Compatibility**: Includes [**Pacifist Options - When It Makes Sense**](https://www.nexusmods.com/morrowind/mods/47961)  
 * Lleran Terano: adds and force equips two exquisite rings. Now if you calm him it will be possible to pickpocket Adusamsi's Ring and finish the quest without killing him. 
 * LDM change: DOES NOT force equip another weapon. You'll have to kill him if you want the Ice Blade of the Monarch, since that's not required to complete the quest and it seems unlikely that you would be able to pickpocket it.
