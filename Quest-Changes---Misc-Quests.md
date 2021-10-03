@@ -2,9 +2,19 @@
 ## Balmora
 **[Town_Balmora]**  
 **Compatibility**: Contains changes from [Balmora Rumor Fix](https://www.nexusmods.com/morrowind/mods/47455) by Lucevar.  
-* You will no longer be told that Larrius Varro is looking for you until you're at least level 6. How would he know that you're good at solving problems like this when you've just stepped off the boat?  
+* You will no longer be told that Larrius Varro is looking for you until you have a reputation score of at least 6. How would he know that you're good at solving problems like this when you've just stepped off the boat?  
 * You can now turn Larrius Varro down by saying you don't want to get involved in this. If you change your mind, you can still complete the quest by killing the bad people as usual.  
 * Larrius's "little present" dialogue will now change depending on whether you're a member of the Blades or not. If you haven't joined the Blades, he won't mention that it's from the Emperor. Should make this quest a little more RP-friendly for people using alternative start mods.  
+* If the player carries out a bloodbath for Larrius Varro, the two patrons on the roof of the Council Club will relocate to the Eight Plates (move script luce_ldm_bloodbathAftermath) triggered by Larrius Varro dialogue in "work" topic. 
+* Added unique greetings for the two patrons before/after the move to the Eight Plates.
+* Added new reactions to the massacre:  
+&nbsp;&nbsp;&nbsp;&nbsp;  Any Camonna Tong left in Balmora will comment that it's an outrage.  
+&nbsp;&nbsp;&nbsp;&nbsp;  Dulnea Ralaal, the proprietor of the Eight Plates, will comment that it's been good for business for her  
+&nbsp;&nbsp;&nbsp;&nbsp;  Argonians and Khajiit will comment that they feel safer now.  
+&nbsp;&nbsp;&nbsp;&nbsp;  If Banor Seran is still alive, he'll talk about how his business is ruined.  
+* Hul's wander radius is set to 1000 (half its vanilla value) by default to prevent her from wandering too close to the Council Club.
+* Hul's wander radius will be increased back to (slightly more than) its vanilla value after Larrius Varro Tells A Little Story has been completed and the Camonna Tong thugs are either dead or moved to the Eight Plates.
+* Added journal town_balmora < 25 filter to "council club" topic, to reduce topic clutter.
 * Also makes the Larrius Varro rumors slightly less annoying:  
 &nbsp;&nbsp;&nbsp;&nbsp;  Town_Balmora 1: Checked finished so that it doesn't open the quest in the quest list when you get this rumor.  
 &nbsp;&nbsp;&nbsp;&nbsp;  Town_Balmora 5: Checked finished so that it doesn't open the quest in the quest list when you get this rumor.  
@@ -13,6 +23,10 @@
 You can still do the quest, marking it as "Finished" only makes it so that it doesn't clutter your quest list.
 
 ## Pelagiad
+**[Ahnassi: Smooth Moves]**  
+* Removes the gender restrictions on Ahnassi's romance.
+* Restores the 50 agility requirement
+
 **[Beauty and the Bandit]**  
 Compatibility: Merges and extends changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797).  
 * Adds new dialogue option: you can now try to talk Maurrie out of it by telling her its a terrible idea. She'll refuse to see sense, but you can try. Provides a RP option for a "tactful, responsible adult" response, rather than "for the sake of love!" or "you're a blithering moron, I'm not helping".
