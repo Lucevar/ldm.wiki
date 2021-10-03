@@ -23,6 +23,12 @@
 
 
 ## Mages Guild
+### NPCS
+* Ajira's rank changed from associate to apprentice
+* Galbedir's rank changed from journeyman to apprentice  
+&nbsp;&nbsp;&nbsp;&nbsp;  The plot thread where they're competing to get to journeyman doesn't make sense if Galbedir's already got there first.
+* Sosia Caristiana added to Mages Guild as a journeyman (by GAMA)
+
 [ **Ajira's Flowers** ]  
 **Compatibility**: Inspired by [**Ajira Deflowered**](https://www.nexusmods.com/morrowind/mods/47585).  
 * Removes the willow anther and heather from Ajira's inventory. It makes no sense for her to send you to find her samples of them if she already has a restocking supply available.
