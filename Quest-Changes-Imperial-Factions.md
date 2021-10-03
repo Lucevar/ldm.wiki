@@ -39,4 +39,8 @@
 * Adds a restocking supply of marshmerrow instead.
 * Differs from Alice's implementation in two ways: first, changes are accomplished by script, so it will be compatible with mods that change Ajira. Second, it adds marshmerrow instead of bloat and netchleather. 
 
+## Thieves Guild
+[ **Brother Nads** ]
+* Gentleman Jim Stacey will be a gentleman and arrange for Nads Tharen's body to be respectfully buried (disabled) after the quest is complete.
+
 ## Twin Lamps
