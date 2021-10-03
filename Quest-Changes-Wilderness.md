@@ -46,6 +46,11 @@
 **Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797)  
 * Viatrix Petilia will relocate to the Tower of Dusk upon completion of the quest.  
 
+## Bitter Coast
+[ **Fjol The Outlaw** ]  
+**Compatibility**: Includes [**Pacifist Options - When It Makes Sense**](https://www.nexusmods.com/morrowind/mods/47961)  
+* New quest completion option: If you encounter Fjol and give him the money he demands instead of fighting him, you can report his location to Larrius Varro and have the guards arrest him. He'll appear in prison in Fort Moonmoth later. You'll get a lesser reward for taking this path.
+
 ## Grazelands  
 [**Girith's Stolen Hides**]  
 **Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797). Possible incompatibility with [OAAB Grazelands](https://www.nexusmods.com/morrowind/mods/49075) - make sure OAAB Grazelands loads later.    
