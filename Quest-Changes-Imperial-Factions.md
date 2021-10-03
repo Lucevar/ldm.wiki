@@ -71,8 +71,8 @@ Makes Darius a little bit saner. Darius now gives the Cure Kwama Queen quest fir
 * Widow Vabdas will acknowledge if you got yourself arrested in the course of helping her.
 * Darius will mention the donation fund that's being set up when you turn the quest in  
 * Changed reward: Darius now asks what your preferred weapon is and offers a choice between an Imperial Broadsword, an Imperial Spear, or an Imperial Mace as your reward for this quest. Darius mentions that maces are favoured by many knights.  
-&nbsp;&nbsp;&nbsp;&nbsp;  Added Remiros' Imperial spear. 
-&nbsp;&nbsp;&nbsp;&nbsp;  Added Remiros' Imperial mace. 
+&nbsp;&nbsp;&nbsp;&nbsp;  Added Remiros' Imperial spear.  
+&nbsp;&nbsp;&nbsp;&nbsp;  Added Remiros' Imperial mace.   
 
 ## Mages Guild
 ### NPCS
