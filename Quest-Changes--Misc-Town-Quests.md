@@ -54,6 +54,12 @@ Compatibility: Merges and extends changes from [**GAMA**](https://www.nexusmods.
 * Spoiler: Maurrie will reappear in Sadrith Mora at Dirty Muriel's. Nelos will reappear in jail in Ebonheart.  
 * Spoiler: Adds some dialogue to the patrons of Dirty Muriel's depending on the choices you make.  
 
+[ **Nels Llendo** ]  
+**Compatibility**: Includes changes from [**Sexual Harassment Remover**](https://www.nexusmods.com/morrowind/mods/48541) module 11 - Nels Llendo - Expander, and 
+* SHR: You now have the option to tell Nels he's being a boor by asking for kisses at swordpoint.
+* You can now ask Nels for another kiss when he moves to the Halfway Tavern, if you kissed him the first time round, and if your disposition is high enough. Otherwise he'll tell you he'd sooner kiss a guar ;)
+* He won't kiss you if you're diseased, though.
+
 ## Seyda Neen
 **[MS_LookOut: Fargoth's Hiding Place]**  
 * Adds new quest option:  
