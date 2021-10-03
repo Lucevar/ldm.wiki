@@ -52,8 +52,8 @@ Changes Athyn Sarethi and Shardie's appearances to better reflect their ages in 
 * Fixes a typo in Uvoo Llaren's line "I am disappointed by ..."
 * Changes Mendel Eves from a Nord to a Dunmer (as his name is clearly Dunmer and there is no mention of him being a Nord in the dialogue). I think it would be noteworthy if he WERE a Nord Buoyant Armiger!
 
-[ **Temple: Slay Raxle Berne** ]
+[ **Temple: Slay Raxle Berne** ]  
 **Compatibility**: Includes and extends changes from [**FMI - Alice's Package**](https://www.nexusmods.com/morrowind/mods/48003)  
-* [[ Galom Daeus ]] There are two lines where Tharer Rotheloth tells you to go kill Raxle Berne and gives you the holy implements of the Temple's vampire hunters. One of the items he gives you is a Belt of Balyna's Soothing Balm, however Balyna is an *Imperial Cult* saint. 
+* [Galom Daeus] topic: There are two lines where Tharer Rotheloth tells you to go kill Raxle Berne and gives you the holy implements of the Temple's vampire hunters. One of the items he gives you is a Belt of Balyna's Soothing Balm, however Balyna is an *Imperial Cult* saint. 
 * Alice's implementation switches it out for a Veloth's Robe, however there is a THIRD line where you can receive the holy implements: if, without being given the quest, you've already killed Raxle Berne, Tharer Rotheloth will give you the implements. In this entry, instead of a Belt of Balyna's Soothing Balm, he gives you a Saint's Shield instead.
 * LDM Fix: All three entries now give you a Saint's Shield. This is a lot more generous, but it's not unreasonable, imo. He's already giving you a unique daedric warhammer, and Saint's Shields are available from several Temple enchanters.
