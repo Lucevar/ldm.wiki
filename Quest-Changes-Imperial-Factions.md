@@ -5,7 +5,7 @@
 ## Fighters Guild
 
 ## Imperial Cult
-[ **Imperial Cult: Scroll of Fiercely Roasting** ]
+[ **Imperial Cult: Scroll of Fiercely Roasting** ]  
 **Compatibility**: Includes and extends changes from [**FMI - Alice's Package**](https://www.nexusmods.com/morrowind/mods/48003)  
 * The Scroll of Fiercely Roasting is meant to be an Imperial Cult artifact, but the Telvanni Hlendrisa Seleth has ten copies of it for sale. 
 * Removes the Scrolls of Fiercely Roasting from Hlendrisa Seleth and replaces them with Scrolls of Hellfire instead.
