@@ -1,6 +1,6 @@
 # Misc Quests - Towns
 ## Balmora
-**[Town_Balmora]**  
+**[Town_Balmora: Larrius Varro Tells A Little Story]**  
 **Compatibility**: Contains changes from [**Balmora Rumor Fix**](https://www.nexusmods.com/morrowind/mods/47455) and [**FMI - HulStop**](https://www.nexusmods.com/morrowind/mods/47121).  
 * You will no longer be told that Larrius Varro is looking for you until you have a reputation score of at least 6. How would he know that you're good at solving problems like this when you've just stepped off the boat?  
 * You can now turn Larrius Varro down by saying you don't want to get involved in this. If you change your mind, you can still complete the quest by killing the bad people as usual.  
@@ -80,7 +80,14 @@ Compatibility: Merges and extends changes from [**GAMA**](https://www.nexusmods.
 * Permacorpse disposal: Socucius Ergalla will now arrange for Processus Vitellius's burial when you tell him about the murder.  
 * Some tweaks to vanilla dialogue.  
 
+## Tel Branora
+[ **Therana vs Trerayna** ]  
+* If Trerayna Dalen is dead, people in Tel Branora will no longer tell you about her camp if you ask about "someone in particular".
+
 ## Vivec
 [**The Bad Actor**]  
 **Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797)  
 * Marcel Maurard will relocate to be closer to his new patron after the quest. 
+* Miun-Gei's quest greeting filtering changed so that it will appear even if the player has already heard the rumor about the quest. Before, hearing the rumor blocked the quest.
+* Marcel Maurard will give his greeting even before you've heard about the quest, because he's an annoying fool, he should be annoying people.
+* Marcel Maurard's wander radius set to 0, and he's moved to stand outside Miun-Gei's shop.
