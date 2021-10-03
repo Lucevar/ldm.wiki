@@ -7,7 +7,18 @@
 * You now get +1 reputation if Ulyne Hlenim gives you a glowing report. No change if your performance is merely satisfactory.
 
 ## Imperial Cult
-[ **Imperial Cult: Scroll of Fiercely Roasting** ]  
+[ **The Stolen Bowl** ]  
+* Changes filters so that the topic disappears after the quest to reduce topic clutter.
+* Except for the entry in Gnaar Mok when you've killed him. In that case, npcs now lose disposition.
+* Kaye also loses disposition if you killed Caryarel and bring him up again.
+
+[ **Ice Blade of the Monarch** ]
+**Compatibility**: Includes [**Pacifist Options - When It Makes Sense**](https://www.nexusmods.com/morrowind/mods/47961)  
+* Lleran Terano: adds and force equips two exquisite rings. Now if you calm him it will be possible to pickpocket Adusamsi's Ring and finish the quest without killing him. 
+* LDM change: DOES NOT force equip another weapon. You'll have to kill him if you want the Ice Blade of the Monarch, since that's not required to complete the quest and it seems unlikely that you would be able to pickpocket it.
+
+
+[ **Scroll of Fiercely Roasting** ]  
 **Compatibility**: Includes and extends changes from [**FMI - Alice's Package**](https://www.nexusmods.com/morrowind/mods/48003)  
 * The Scroll of Fiercely Roasting is meant to be an Imperial Cult artifact, but the Telvanni Hlendrisa Seleth has ten copies of it for sale. 
 * Removes the Scrolls of Fiercely Roasting from Hlendrisa Seleth and replaces them with Scrolls of Hellfire instead.
@@ -16,11 +27,6 @@
 **Compatibility**: Includes [**Pacifist Options - When It Makes Sense**](https://www.nexusmods.com/morrowind/mods/47961)   
 * Galmis Dren: Adds and force equips two exquisite rings. Now if you calm him it will be possible to pickpocket the Ring of the Wind and finish the quest without killing him.
 * Adds an extra line to Jon Hawker that acknowledges the death of Galmis Dren if you kill him.
-
-[ **Ice Blade of the Monarch** ]
-**Compatibility**: Includes [**Pacifist Options - When It Makes Sense**](https://www.nexusmods.com/morrowind/mods/47961)  
-* Lleran Terano: adds and force equips two exquisite rings. Now if you calm him it will be possible to pickpocket Adusamsi's Ring and finish the quest without killing him. 
-* LDM change: DOES NOT force equip another weapon. You'll have to kill him if you want the Ice Blade of the Monarch, since that's not required to complete the quest and it seems unlikely that you would be able to pickpocket it.
 
 ## Imperial Legion
 [**Uniform and Expulsion Dialogue**]  
