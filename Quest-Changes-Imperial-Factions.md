@@ -3,6 +3,8 @@
 ## Blades
 
 ## Fighters Guild
+[ **Vas** ]  
+* You now get +1 reputation if Ulyne Hlenim gives you a glowing report. No change if your performance is merely satisfactory.
 
 ## Imperial Cult
 [ **Imperial Cult: Scroll of Fiercely Roasting** ]  
@@ -31,10 +33,34 @@
 * LDM adds an extra line which you'll get if you have been permanently expelled and can no longer make amends:
 > 	By your actions, you have lost the trust of the %Faction. Expect no favor from me.
 
-[**Gnisis Egg Mine**]  
+### Darius Quests
+Makes Darius a little bit saner. Darius now gives the Cure Kwama Queen quest first, followed by the land deed quest. Who cares about potential new docks if the town's main industry is shut down by blight? And who gives a potentially delicate negotiation task to someone who is not just a newbie, but literally COMPLETELY UNTRIED? You've never so much as killed a scrib on behalf of the Legion but he trusts you with this? Nah.
+
+[ **Cure Kwama Queen** ]
 **Compatibility**: Contains changes from [**FMI - Legion Dialogue**](https://www.nexusmods.com/morrowind/mods/47318)  
+
+* Is now the first quest you'll receive from Darius.  
+* Adds a sentence explaining that Lugrub gro-Ogdum has been posted to keep the warriors from breaking out of the Queen's chamber and attacking the miners.
+* With high enough speechcraft (45), you can convince Lugrub to help you fight the Kwama Warriors. Otherwise, he'll tell you that he's been posted to make sure they don't escape the room, not to fight them. 
+* Orcs have an easier time passing this check (30) and get a unique line if they do.
+* General Darius, first quest-giving response: Adds a sentence explaining that the reason nobody has cured the Queen yet is because the kwama warriors have gone berserk and are attacking anyone who gets close, even miners.
+* Hetman Abelmawia: adds a line about how the last miners who tried to cure the queen came back badly wounded, and warns the player about the kwama warrior's shock magic.
+* Added a line acknowledging Lugrub's death if he dies during this quest.
+* Hetman Abelmawia will give you one, and only one, scroll of blight curing if you're on the quest. He says he'll bill the Legion for it.
 * [Eggmine] topic: Keeps FMI's new lines where the legion acknowledges that they're the ones closing the mine. Doesn't change Vatollia Apo's filtering, as PfP 4.0+ now handles this.
 
+[ **Land Deed** ]
+* Is now the second legion quest you'll receive instead of the first.
+* Allow non-Legion characters to investigate the murder, beginning by speaking either to Widow Vabdas or by finding Mansilamat's ghost.  
+* Widow Vabdas will no longer recommend joining the legion; fixed a filter.  
+* Adds a dialogue line to the egg miners about Mansilamat's death  
+* After speaking to Mansilamat's ghost, either before or after retrieving Lugrub's axe, but BEFORE bringing Darius the axe as proof, you can speak to Lugrub and arrange a proper coverup of the murder. Lugrub will give you some flin as thanks. You'll have to steal the land deed to finish the quest in this scenario.
+* Adds an option to accuse Lugrub of the murder before turning in the proof instead of conspiring with him to cover it up as per the previous option (in vanilla, if you talk to him while carrying the axe he just attacks you)
+* Adds an option to accuse Lugrub of the murder after turning in the proof, tell him he's been declared an outlaw, and that you will deliver justice.
+* Darius will mention the donation fund that's being set up when you turn the quest in  
+* Changed reward: Darius now asks what your preferred weapon is and offers a choice between an Imperial Broadsword, an Imperial Spear, or an Imperial Mace as your reward for this quest. Darius mentions that maces are favoured by many knights.
+&nbsp;&nbsp;&nbsp;&nbsp;  Added Remiros' Imperial spear. 
+&nbsp;&nbsp;&nbsp;&nbsp;  Added Remiros' Imperial mace. 
 
 ## Mages Guild
 ### NPCS
@@ -52,5 +78,9 @@
 ## Thieves Guild
 [ **Brother Nads** ]
 * Gentleman Jim Stacey will be a gentleman and arrange for Nads Tharen's body to be respectfully buried (disabled) after the quest is complete.
+
+[ **Loot the Mages Guild** ]
+* The sentry will no longer be hostile if you're also a member of the Mages Guild in good standing.
+* He'll still be hostile if you've been expelled.
 
 ## Twin Lamps
