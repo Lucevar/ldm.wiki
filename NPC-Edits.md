@@ -116,3 +116,26 @@ If a mod you're using also edits one of these mods, creating a merged objects es
 [ **vevul alver** ] added to Redoran - Lawman.  
 
 [ **zallit assattadaishah** ] CM - added to faction Ashlanders  
+
+## Change Justifications and Compatibility
+**Compatibility**: Includes most of [**NPC Faction Affiliator Corrector**](https://www.nexusmods.com/morrowind/mods/47743)  
+
+There were a lot of NPCs that should belong to factions but didn't. Now they do.  
+
+* NPCs in Molag Mar: Redoran Stronghold, Ald-ruhn manors, Milk now belong to House Redoran. Two very well-dressed commoners hanging out near Bolvyn Venim have been made nobles as well.
+--- Note: this may make certain quests harder if you belong to House Redoran, as you'll have to find a way to complete them without getting expelled.
+* Buoyant Armigers now belong to the Temple (and one of them has been un-Norded)
+* Dark Brotherhood NPCs from pre-Tribunal now belong to the Dark Brotherhood faction
+* East Empire Company NPCs from pre-Bloodmoon now belong to the East Empire Company faction
+* Dunmer Thieves Guild NPCs at Dren Plantation have been made Camonna Tong instead.
+* Helseth, Barenziah, and otherwise unaffiliated NPCs with the Hlaalu surname have been made part of House Hlaalu.
+* Known abolitionists such as Jobasha and Sterdecan are now Twin Lamps. Ilmeni Dren is left as Hlaalu.
+--- Added a line to [[ background ]] topic for Twin Lamps, so the new members of the Twin Lamps won't casually admit to being members of an illegal organisation.
+* Crito Olcinius, an Imperial Cult priest, no longer wears Temple robes.
+
+NPC Faction Affiliator Corrector adds a Dissident Priest faction, which I chose not to carry over, mostly because I wasn't sure how organised of a faction they can really be considered. I'd need to think more about this one.
+
+NPCs changed by NPC FAC whose changes I DID NOT keep for LDM:
+* arvama rathri -> She's not OPENLY Camonna Tong, and I think it's good to have the nuance of CT-sympathetic members of House Hlaalu show up.
+* beraren sadri, daynillo lleran, evesa omalas, felayn andral, fraki, gilvas barelo, mibdinahaz addunipu, taren omothan, tivam sadri are unchanged because I decided not to create a Dissidents faction (see above)
+* hetman abelmawia - as per the Hetman Abelmawia dialogue I added in LDM - Context Matters, I see the Hetman as being a village official, chosen by the villagers to be their representatives to the Temple, the Legion, and House Redoran. In that light it doesn't make sense to keep NPC FAC's change that makes him Redoran.
