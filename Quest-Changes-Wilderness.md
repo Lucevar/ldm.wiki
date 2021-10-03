@@ -112,6 +112,7 @@
 **Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797). Change is now compatible with [**Tomb of the Snow Prince**](https://www.nexusmods.com/morrowind/mods/46810).    
 * Hisin Deep-Raed goes on holiday to Solstheim after his ordeal. In LDM, he will go to Thirsk instead of outside in the wilderness, for compatibility with TOTSP.     
 * Hisin will now get some armor on the way to his new home.  
+* Changed choices in enchant topic to say "cure this disease" rather than "cure your paralysation", as the vanilla dialogue suggests that you need to find him a cure paralysation potion instead of the correct cure disease potion.
 
 [**The Shirt of His Back**]  
 **Compatibility**: Includes changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797) and [**Oath To Saint Roris Instead**](https://www.nexusmods.com/morrowind/mods/47339)/[**Alice's Megamod Merge**](https://www.nexusmods.com/morrowind/mods/47466)      
