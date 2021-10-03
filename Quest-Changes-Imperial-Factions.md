@@ -23,5 +23,10 @@
 
 
 ## Mages Guild
+[ **Ajira's Flowers** ]  
+**Compatibility**: Inspired by [**Ajira Deflowered**](https://www.nexusmods.com/morrowind/mods/47585).  
+* Removes the willow anther and heather from Ajira's inventory. It makes no sense for her to send you to find her samples of them if she already has a restocking supply available.
+* Adds a restocking supply of marshmerrow instead.
+* Differs from Alice's implementation in two ways: first, changes are accomplished by script, so it will be compatible with mods that change Ajira. Second, it adds marshmerrow instead of bloat and netchleather. 
 
 ## Twin Lamps
