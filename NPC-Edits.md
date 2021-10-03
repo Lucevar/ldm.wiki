@@ -139,3 +139,24 @@ NPCs changed by NPC FAC whose changes I DID NOT keep for LDM:
 * arvama rathri -> She's not OPENLY Camonna Tong, and I think it's good to have the nuance of CT-sympathetic members of House Hlaalu show up.
 * beraren sadri, daynillo lleran, evesa omalas, felayn andral, fraki, gilvas barelo, mibdinahaz addunipu, taren omothan, tivam sadri are unchanged because I decided not to create a Dissidents faction (see above)
 * hetman abelmawia - as per the Hetman Abelmawia dialogue I added in LDM - Context Matters, I see the Hetman as being a village official, chosen by the villagers to be their representatives to the Temple, the Legion, and House Redoran. In that light it doesn't make sense to keep NPC FAC's change that makes him Redoran.
+
+=== [ Merged in: [**PoodleSandwich's FMI - Athyn and Shardie**](https://www.nexusmods.com/morrowind/mods/47322) ] =====
+
+Changes Athyn Sarethi and Shardie's appearances to better reflect their ages in lore, according to the book Hope of the Redoran.
+
+* Athyn's head model changed from b_n_dark_elf_m_head_05 to b_n_dark_elf_m_head_09
+* Shardie's head model changed from b_n_redguard_f_head_01 to b_n_redguard_f_head_05
+
+===== [ Merged in: [**Ithilien87's Hlaalu Rank Adjust**](http://mw.modhistory.com/download-87-5839) ] =============
+
+A small subset of Hlaalu Rank Adjust changes included, specifically the NPC rank changes and the "background" dialogue entries to support them.
+
+Does not include any of the Yellow Register or post-Councillor changes.
+
+NPC changes:
+[ almse arenim ] Lawman -> House Cousin  
+[ avon oran ] Kinsman -> House Cousin  
+[ baren alen ] Oathman -> Kinsman  
+[ nileno dorvayn ] Kinsman -> House Cousin  
+[ ondres nerano ] Hireling -> Kinsman  
+[ ralen hlaalo ] Hireling -> Kinsman  
