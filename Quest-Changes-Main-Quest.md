@@ -6,6 +6,9 @@
 * Adds a new race-specific line to Caius for Orc PCs when talking about how Sharn gra-Muzgob is smart "for an orc".
 * Differs slightly from Alice's implementation: where she adds "no offense" to the insult, I just remove the insult. As a spymaster, Caius seems like he would be well-practiced at watching his words.
 
+[ **Vivec Informants** ]  
+* Ethys Savil and friends Favel Gobor and Urven Davor now come with 100% more racist greetings. They're not only racist to Huleeya, but racist to you, too, if you're a Khajiit or Argonian. Disposition drops twice as much for beast race characters.
+
 ## Hortator and Nerevarine
 [ **Hlaalu Hortator** ]
 **Compatibility**: Includes module 5 - Curio - Hortator - Reducer from [**Sexual Harassment Reducer**](https://www.nexusmods.com/morrowind/mods/48541)  
