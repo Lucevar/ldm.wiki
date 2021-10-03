@@ -25,6 +25,11 @@ NPC changes:
 - Almse Arenim: I am %name, %rank of %faction, and Governer of Gnaar Mok.  
 - Odral Helvi: I am %name, %rank of %faction, and Governer of Caldera.  
 
+### Hlaalu Quests
+[**Murder of Ralen Hlaalo**]  
+* Nileno Dorvayn will tell you that burial arrangements have been made for Ralen Hlaalo once the mystery of his murder is resolved (if you're Hlaalu), and his corpse will be disabled.   
+* If you're Redoran, Telvanni, or unaffiliated, she'll assume you don't care, give you the reward, and arrange the burial anyway.
+
 ## House Redoran
 ### General Changes
 **Compatibility**: Includes changes from [**PoodleSandwich's FMI - Athyn and Shardie**](https://www.nexusmods.com/morrowind/mods/47322)  
@@ -35,6 +40,17 @@ Changes Athyn Sarethi and Shardie's appearances to better reflect their ages in 
 * Shardie's head model changed from b_n_redguard_f_head_01 to b_n_redguard_f_head_05
 
 ### Redoran Quests
+[**Guard Sarethi Manor**]  
+* The Morag Tong and Redoran guard corpses will be cleared away on cell change after the attempted assassination. Rotting corpses aren't great decor.
+* Disables triggered by turning the quest in to Neminda.
+* new script: luce_ldm_disableSarethiBodies
+
+NPCs who will be disabled:
+* redoran guard sarethi1
+* redoran guard sarethi2
+* gragus lleran
+* arsyn salas
+
 [**Ondres Nerano's Slanders**]  
 **Compatibility**: Includes changes from [**FMI - Current Councilors**](https://www.nexusmods.com/morrowind/mods/47342)  
 * LDM includes Current Councilors unedited and in its entirety. When asked about Redoran Councilors, or when giving the quest about Ondres Nerano's slanders, Athyn Sarethi will respond correctly depending on whether or not Bolvyn Venim is still alive.  
