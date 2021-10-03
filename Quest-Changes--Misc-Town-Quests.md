@@ -23,6 +23,25 @@
 &nbsp;&nbsp;&nbsp;&nbsp;  Town_Balmora 15: Checked restart so that it opens the quest if you got one of the other rumors before getting this entry.  
 You can still do the quest, marking it as "Finished" only makes it so that it doesn't clutter your quest list.
 
+## Gnisis
+[**Hentus' Pants**]  
+**Compatibility**: Integrates changes from [**Alice's Hentus Needs Pants Overhaul**]()/[**Alice's Mega Merge**](https://www.nexusmods.com/morrowind/mods/47466) and Remiros's unreleased Quest Choices mod.  
+
+New choices when dealing with Hainab:
+* Original choice intact: raise his disposition to 80
+* As a member of the Legion in uniform, order Hentus to give the pants back
+* Intimidate Hainab into returning the pants [50 strength]
+* Convince Hainab the prank is in poor taste [45 speechcraft]  
+New reaction lines depending on how you complete the quest (keep pants, give replacement pair, etc)
+
+New choices when dealing with Hentus:
+* Gift him a pair of identical pants. He'll accept them if you insist, but you'll only get one hackle-lo as a reward instead of 3.
+* Tell him the reward is inadequate and ask for more [60 speechcraft]
+* Hentus' disposition will now drop if you decide to keep the pants. Keeping them will also finish the quest. Added a new reaction line if you do decide to keep them.
+
+* Choices are now written dialogue rather than actions
+* Added a new response at journal ms_hentuspants = 10 "Please hurry, this river is cold." rather than repeating the request to find the pants.
+
 ## Pelagiad
 **[Ahnassi: Smooth Moves]**  
 * Removes the gender restrictions on Ahnassi's romance.
