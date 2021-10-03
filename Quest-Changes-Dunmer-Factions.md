@@ -30,6 +30,10 @@ NPC changes:
 * Nileno Dorvayn will tell you that burial arrangements have been made for Ralen Hlaalo once the mystery of his murder is resolved (if you're Hlaalu), and his corpse will be disabled.   
 * If you're Redoran, Telvanni, or unaffiliated, she'll assume you don't care, give you the reward, and arrange the burial anyway.
 
+[ **Hlaalu Sponsor** ]
+**Compatibility**: Contains module 9 - Curio - House Hlaalu - Expander - SC Req from [**Sexual Harassment Remover**](https://www.nexusmods.com/morrowind/mods/48541)  
+* You now have the option to refuse to strip for Crassius but still gain him as a sponsor, if your speechcraft is high enough [50].  
+
 ## House Redoran
 ### General Changes
 **Compatibility**: Includes changes from [**PoodleSandwich's FMI - Athyn and Shardie**](https://www.nexusmods.com/morrowind/mods/47322)  
