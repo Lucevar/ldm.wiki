@@ -18,10 +18,10 @@
 [ **Zainab Nerevarine: Telvanni Bride** ]  
 **Compatibility**: Includes module 3 - Telvanni Bride from [**Sexual Harassment Reducer**](https://www.nexusmods.com/morrowind/mods/48541)  
 * Adds two alternative paths for completing the Zainab Nerevarine questline that do not require you to bring an enslaved woman to marry the Ashkhan. One of the paths is presented to the player when you seek counsel from the Zainab Wise Woman.  
-* You now have three options:
-&nbsp;&nbsp;&nbsp;&nbsp;  Reytha Dren, a commoner in Tel Mora
-&nbsp;&nbsp;&nbsp;&nbsp;  Falura Llervu, the slave in Tel Aruhn [vanilla]
-&nbsp;&nbsp;&nbsp;&nbsp;  Yourself, if you are a high ranking member of House Telvanni.
+* You now have three options:  
+&nbsp;&nbsp;&nbsp;&nbsp;  Reytha Dren, a commoner in Tel Mora  
+&nbsp;&nbsp;&nbsp;&nbsp;  Falura Llervu, the slave in Tel Aruhn [vanilla]  
+&nbsp;&nbsp;&nbsp;&nbsp;  Yourself, if you are a high ranking member of House Telvanni.  
 
 ## Misc Sixth House Quests
 [ **Ald-ruhn: Strange Man At Gindrala Hleran's House** ]  
