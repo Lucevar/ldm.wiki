@@ -23,7 +23,7 @@
 * The Scroll of Fiercely Roasting is meant to be an Imperial Cult artifact, but the Telvanni Hlendrisa Seleth has ten copies of it for sale. 
 * Removes the Scrolls of Fiercely Roasting from Hlendrisa Seleth and replaces them with Scrolls of Hellfire instead.
 
-[ **Ring in Darkness** ]
+[ **Ring in Darkness** ]  
 **Compatibility**: Includes [**Pacifist Options - When It Makes Sense**](https://www.nexusmods.com/morrowind/mods/47961)   
 * Galmis Dren: Adds and force equips two exquisite rings. Now if you calm him it will be possible to pickpocket the Ring of the Wind and finish the quest without killing him.
 * Adds an extra line to Jon Hawker that acknowledges the death of Galmis Dren if you kill him.
