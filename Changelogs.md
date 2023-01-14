@@ -1,6 +1,54 @@
 ## LDM - Context Matters
 
 <details>
+  <summary>Context Matters v1.6</summary>
+</details>
+### Topic Changes
+* [abolitionists]  
+-- Some filtering fixes so that Hlaalu hanging around on slave-holding plantations don't talk about how they agree with abolitionists.
+-- Added unique lines for Ilmeni Dren, Orvas Dren, Vedam Dren, and Fruscia Abitius.
+-- Added new lines for various groups in Dren Plantation
+-- Added a line for the Camonna Tong
+-- Tweaked wording of many entries to avoid the we/us idiomatic usage argument.  
+
+* [background]   
+Thavere Vedrano now has a unique entry
+
+* [Bacola Closcius]  
+-- Fixed incorrect NoLore filtering that was causing NoLore NPCs in the South Wall to give an incorrect response.
+-- Generic responses will no longer be available after speaking to Caius to prevent dialogue cluttering
+
+* [Caius Cosades]  
+-- Moved some entries around so that unique dialogue for rogues and thieves is more likely to show up. 
+
+* [Dagoth Ur]   
+-- Dunmer now have responses reflecting the fact that this is THEIR faith. Paupers and commoners now describe things in laymens terms rather than the very formal, savant-like descriptions they had previously, while Priests emphasise the official stance of the Temple.
+
+* [foyada]   
+-- Removed extraneous 'the'
+
+* [little secret]  
+Entries in Pelagiad and Caldera questioning how zealously the Temple has been cracking down on the Nerevarine stuff now have two versions: one for Dunmer, one for everyone else, to prevent Imperials from claiming that it's about time Nerevar showed up to boot the empire out.
+
+* [my trade]  
+Thavere Vedrano now has a unique entry
+
+* [services]  
+-- Service providers in Caldera, Molag Mar, and Dagon Fel will no longer talk about themselves in 3rd person. They each get a uniqueish line (variants on a theme, mostly). Refiltered Seyda Neen and Hla Oad's services line so no-one talks about themselves in 3rd person either.
+
+* [Skooma]  
+-- Bacola Closcius will now be less squeamish about skooma if you're in the Thieves Guild. He'll give the vanilla line if you're not.
+
+* [Temple]  
+In vanilla, members of the Temple talk about it as though they're not part of it. Fixed.
+
+* [visiting an ashlander camp]
+Refiltered entries; Ashlander scouts will now give you a warning, all of the other entries are now filtered so only non-ashlanders say them
+
+### Misc changes
+- Dorisa Darvel/Hasphat Antabolis - Dorisa now sells the books Hasphat says she does.
+
+<details>
   <summary>Context Matters v1.5</summary>
   
   ## Context Matters v1.5
