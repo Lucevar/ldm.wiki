@@ -2,7 +2,9 @@
 
 <details>
   <summary>Context Matters v1.6</summary>
+
 ### Topic Changes  
+*** 
 * [abolitionists]  
 -- Some filtering fixes so that Hlaalu hanging around on slave-holding plantations don't talk about how they agree with abolitionists.  
 -- Added unique lines for Ilmeni Dren, Orvas Dren, Vedam Dren, and Fruscia Abitius.  
