@@ -45,20 +45,27 @@ New choices when dealing with Hentus:
 ## Pelagiad
 **[Ahnassi: Smooth Moves]**  
 * Removes the gender restrictions on Ahnassi's romance.
-* Restores the 50 agility requirement
+* Restores the 50 agility requirement  
+* Adds a line to account for her bisexuality; female players are no longer addressed as male  
+* Ahnassi will now put on the flamemirror robe if you give it to her  
 
 **[Beauty and the Bandit]**  
 Compatibility: Merges and extends changes from [**GAMA**](https://www.nexusmods.com/morrowind/mods/46797).  
-* Adds new dialogue option: you can now try to talk Maurrie out of it by telling her its a terrible idea. She'll refuse to see sense, but you can try. Provides a RP option for a "tactful, responsible adult" response, rather than "for the sake of love!" or "you're a blithering moron, I'm not helping".
+* Adds new dialogue option: you can now try to talk Maurrie out of it by telling her its a terrible idea. She'll refuse to see sense, but you can try. Provides a RP option for a "tactful, responsible adult" response, rather than "for the sake of love!" or "you're a blithering moron, I'm not helping". 
+* If you kissed Nels Llendo, you now have the option to tell Maurrie you know what she means.
 * Maurrie and Nelos's story will continue: they'll be relocated after you deliver the note. Keep an eye out for them on your travels, and find out what happens to them - your reaction to the story will determine the final outcome.  
 * Spoiler: Maurrie will reappear in Sadrith Mora at Dirty Muriel's. Nelos will reappear in jail in Ebonheart.  
 * Spoiler: Adds some dialogue to the patrons of Dirty Muriel's depending on the choices you make.  
 
 [ **Nels Llendo** ]  
 **Compatibility**: Includes changes from [**Sexual Harassment Remover**](https://www.nexusmods.com/morrowind/mods/48541) module 11 - Nels Llendo - Expander, and 
-* SHR: You now have the option to tell Nels he's being a boor by asking for kisses at swordpoint.
+* SHR: You now have the option to tell Nels he's being a boor by asking for kisses at swordpoint.  
+* Ladies have the option of trying to steal his purse while kissing him.  
+* If you're high enough level, you can intimidate him into not attacking/kissing you.  
 * You can now ask Nels for another kiss when he moves to the Halfway Tavern, if you kissed him the first time round, and if your disposition is high enough. Otherwise he'll tell you he'd sooner kiss a guar ;)
 * He won't kiss you if you're diseased, though.
+* Locals now have more commentary about him (a lot of which was vanilla, just difficult to trigger).  
+* He also has a whole host of new flavour greetings, and will comment on the note from Nelos if you have it in your inventory.
 
 ## Seyda Neen
 **[MS_LookOut: Fargoth's Hiding Place]**  
