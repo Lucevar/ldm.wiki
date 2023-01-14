@@ -81,7 +81,7 @@ NPCs who will be disabled:
 * With a lack of regulation comes, well, a lack of regulation. Not all the new NPCs are as good as their word.
 
 New NPCS:
-* Areach - Enchanter service - Gnisis, Madach Tradehouse
+* Areach - Enchanter service - Gnisis, hanging around the strider port
 * S'Ashi - thief - Khuul, Thongar's Tradehouse
 * Edrose Savos - Healer Service - Maar Gan
 * Falare Dalaril - Alchemist service - Ald Velothi
