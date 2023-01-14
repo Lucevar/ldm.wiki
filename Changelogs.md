@@ -2,13 +2,13 @@
 
 <details>
   <summary>Context Matters v1.6</summary>
-### Topic Changes
+### Topic Changes  
 * [abolitionists]  
--- Some filtering fixes so that Hlaalu hanging around on slave-holding plantations don't talk about how they agree with abolitionists.
--- Added unique lines for Ilmeni Dren, Orvas Dren, Vedam Dren, and Fruscia Abitius.
--- Added new lines for various groups in Dren Plantation
--- Added a line for the Camonna Tong
--- Tweaked wording of many entries to avoid the we/us idiomatic usage argument.  
+-- Some filtering fixes so that Hlaalu hanging around on slave-holding plantations don't talk about how they agree with abolitionists.  
+-- Added unique lines for Ilmeni Dren, Orvas Dren, Vedam Dren, and Fruscia Abitius.  
+-- Added new lines for various groups in Dren Plantation  
+-- Added a line for the Camonna Tong  
+-- Tweaked wording of many entries to avoid the we/us idiomatic usage argument.    
 
 * [background]   
 Thavere Vedrano now has a unique entry
