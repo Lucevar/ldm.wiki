@@ -2,7 +2,6 @@
 
 <details>
   <summary>Context Matters v1.6</summary>
-</details>
 ### Topic Changes
 * [abolitionists]  
 -- Some filtering fixes so that Hlaalu hanging around on slave-holding plantations don't talk about how they agree with abolitionists.
@@ -47,6 +46,7 @@ Refiltered entries; Ashlander scouts will now give you a warning, all of the oth
 
 ### Misc changes
 - Dorisa Darvel/Hasphat Antabolis - Dorisa now sells the books Hasphat says she does.
+</details>
 
 <details>
   <summary>Context Matters v1.5</summary>
